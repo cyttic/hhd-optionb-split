@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+/datasets/
+/fonts/
+/DiffusionPen/
+/data/benyehuda_texts/
+/data/sentences_*
+/diffusionpen/bank_new10/
+/diffusionpen/hebrew_bigrams_new10/
+/evaluation/*/
+/metrics/*/
+/split/optionB_lines.json
+*.npz
+*.pt
+*.safetensors
+.env
